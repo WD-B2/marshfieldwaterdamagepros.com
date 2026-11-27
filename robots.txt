@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://marshfieldwaterdamagepros.com/sitemap.xml

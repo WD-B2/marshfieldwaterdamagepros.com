@@ -1,0 +1,2 @@
+# Cloudflare Pages serves slug/index.html natively. Keep this file free of rules.
+# Add a rule only for a real legacy or cross-domain redirect.
